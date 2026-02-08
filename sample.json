@@ -1,0 +1,15 @@
+{
+    "emp_details":
+    [
+        {
+            "emp_name" : "Tarun",
+            "company_name" : "HCLTech",
+            "job_role" : "Senior Tech Lead"
+        },
+        {
+            "emp_name" : "Navya",
+            "company_name" : "Volksoft Consulting Pvt ltd",
+            "job_role" : "Junior Developer"
+        }
+    ]
+}
